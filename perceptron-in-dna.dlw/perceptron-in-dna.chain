@@ -2,8 +2,8 @@ ROOT0-DLW-CHAIN-v1
 index : 978
 slug  : perceptron-in-dna
 seal  : ec6e3abdb11efb96a1c3f4f67ecb391113fbe66d725083662bb42665fdc879ec
-prev  : 650d78ae1bcd3b8235cd6e75e7c7b62e43de8aee728669d21d1d89611ded3599
-link  : 2748ea4074916be1e91d957d530607d1f8523d4394e261d9456ae5ef3af50e2f
-head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
+prev  : 5dbaae0551cfef45fe40c16ff7d374757307664d172858369ab7e1a32fc838d7
+link  : 7992aae0f94f513fbcf76d84c4506ba07ddd00390f2e004dc3edcecb83f333a1
+head  : c4d41afeaef76470528856d54d86cf480a0e1c2fc8ebc60fbb9eb8e442585f2b
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
